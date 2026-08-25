@@ -66,6 +66,37 @@ img {
 }
 
 /* =========================================================
+   TIPOGRAFIA
+========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2 {
+  letter-spacing: -.04em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+h3,
+h4 {
+  text-wrap: balance;
+}
+
+h1 em,
+h2 em {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  color: #ac6d61;
+}
+
+/* =========================================================
    TOPBAR
 ========================================================= */
 
@@ -257,31 +288,11 @@ img {
   box-shadow: 0 0 0 4px #e3f1e8;
 }
 
-h1,
-h2,
-h3,
-h4,
-p {
-  margin-top: 0;
-}
-
-h1,
-h2 {
-  letter-spacing: -.04em;
-  line-height: 1.08;
-}
-
-h1 em,
-h2 em {
-  font-family: 'Playfair Display', serif;
-  font-weight: 500;
-  color: #ac6d61;
-}
-
 .hero h1 {
   font-size: clamp(44px, 5.4vw, 72px);
   max-width: 630px;
-  margin: 24px 0 22px;
+  margin: 24px 0 27px;
+  line-height: 1.08;
 }
 
 .hero-copy > p {
@@ -558,7 +569,8 @@ h2 em {
 
 .search-heading h2 {
   font-size: 22px;
-  margin: 7px 0 0;
+  margin: 7px 0 18px;
+  line-height: 1.15;
 }
 
 .search-safe {
@@ -652,7 +664,8 @@ h2 em {
 .section-intro h2,
 .section-heading-row h2 {
   font-size: 42px;
-  margin: 12px 0 13px;
+  margin: 14px 0 20px;
+  line-height: 1.12;
 }
 
 .section-intro p {
@@ -728,7 +741,8 @@ h2 em {
 .path-card h3 {
   font-size: 21px;
   letter-spacing: -.04em;
-  margin: 62px 0 9px;
+  margin: 62px 0 14px;
+  line-height: 1.22;
 }
 
 .path-card p {
@@ -779,7 +793,8 @@ h2 em {
 
 .notice-card h3 {
   font-size: 15px;
-  margin: 7px 0 9px;
+  margin: 7px 0 12px;
+  line-height: 1.25;
 }
 
 .notice-card p {
@@ -841,7 +856,8 @@ h2 em {
 
 .step h3 {
   font-size: 14px;
-  margin-bottom: 8px;
+  margin-bottom: 11px;
+  line-height: 1.25;
 }
 
 .step p {
@@ -979,7 +995,7 @@ h2 em {
 .article-content h3 {
   font-size: 16px;
   line-height: 1.35;
-  margin: 10px 0 23px;
+  margin: 10px 0 25px;
 }
 
 .article-content small {
@@ -1011,7 +1027,8 @@ h2 em {
 
 .closing-cta h2 {
   font-size: 40px;
-  margin: 13px 0 12px;
+  margin: 14px 0 17px;
+  line-height: 1.12;
 }
 
 .closing-cta p {
@@ -1153,7 +1170,8 @@ h2 em {
 .directory-header h1,
 .privacy-hero h1 {
   font-size: clamp(45px, 5vw, 66px);
-  margin: 14px 0;
+  margin: 17px 0 23px;
+  line-height: 1.08;
 }
 
 .directory-header p,
@@ -1340,7 +1358,8 @@ h2 em {
 
 .professional-info h3 {
   font-size: 17px;
-  margin: 10px 0 5px;
+  margin: 12px 0 7px;
+  line-height: 1.25;
 }
 
 .crp {
@@ -1454,7 +1473,8 @@ h2 em {
 
 .empty-state h3 {
   color: var(--ink);
-  margin: 17px 0 8px;
+  margin: 19px 0 10px;
+  line-height: 1.25;
 }
 
 .empty-state p {
@@ -1501,7 +1521,8 @@ h2 em {
 
 .profile-heading h1 {
   font-size: 45px;
-  margin: 12px 0 7px;
+  margin: 14px 0 10px;
+  line-height: 1.1;
 }
 
 .profile-heading .crp {
@@ -1539,7 +1560,8 @@ h2 em {
 
 .content-card h2 {
   font-size: 28px;
-  margin: 11px 0 16px;
+  margin: 12px 0 18px;
+  line-height: 1.15;
 }
 
 .content-card p {
@@ -1589,8 +1611,9 @@ h2 em {
 }
 
 .schedule-header h3 {
-  margin: 8px 0 0;
+  margin: 9px 0 0;
   font-size: 18px;
+  line-height: 1.25;
 }
 
 .schedule-header > svg {
@@ -1652,7 +1675,8 @@ h2 em {
 .secure-card h3 {
   color: var(--ink);
   font-size: 14px;
-  margin: 14px 0 8px;
+  margin: 15px 0 10px;
+  line-height: 1.25;
 }
 
 .secure-card p {
@@ -1675,7 +1699,8 @@ h2 em {
 
 .patient-welcome h1 {
   font-size: 42px;
-  margin: 10px 0 7px;
+  margin: 12px 0 10px;
+  line-height: 1.1;
 }
 
 .patient-welcome p {
@@ -1830,7 +1855,8 @@ h2 em {
 
 .next-appointment h2 {
   font-size: 24px;
-  margin: 9px 0 14px;
+  margin: 10px 0 17px;
+  line-height: 1.15;
 }
 
 .appointment-meta {
@@ -1901,7 +1927,8 @@ h2 em {
 .patient-card-heading h3 {
   color: var(--ink);
   font-size: 17px;
-  margin: 7px 0 0;
+  margin: 8px 0 12px;
+  line-height: 1.25;
 }
 
 .journal-preview p {
@@ -1967,7 +1994,8 @@ h2 em {
 
 .patient-section-heading h2 {
   font-size: 22px;
-  margin: 8px 0 0;
+  margin: 9px 0 0;
+  line-height: 1.15;
 }
 
 .shortcut-grid {
@@ -2040,6 +2068,7 @@ h2 em {
 
 .privacy-hero h1 {
   margin-top: 21px;
+  margin-bottom: 25px;
 }
 
 .privacy-grid {
@@ -2069,7 +2098,8 @@ h2 em {
 
 .privacy-item h2 {
   font-size: 18px;
-  margin: 2px 0 10px;
+  margin: 3px 0 13px;
+  line-height: 1.2;
 }
 
 .privacy-item p {
@@ -2107,7 +2137,8 @@ h2 em {
 
 .privacy-legal h2 {
   font-size: 32px;
-  margin: 13px 0;
+  margin: 14px 0 18px;
+  line-height: 1.15;
 }
 
 .privacy-legal p {
@@ -2164,7 +2195,8 @@ h2 em {
 
 .modal h2 {
   font-size: 30px;
-  margin: 14px 0 12px;
+  margin: 16px 0 17px;
+  line-height: 1.15;
 }
 
 .modal-intro {
@@ -2675,8 +2707,9 @@ h2 em {
 
   .hero h1 {
     font-size: 50px;
-    line-height: 1.03;
+    line-height: 1.05;
     margin-top: 20px;
+    margin-bottom: 24px;
   }
 
   .hero-copy > p {
@@ -2745,6 +2778,7 @@ h2 em {
 
   .search-heading h2 {
     font-size: 20px;
+    margin-bottom: 16px;
   }
 
   .search-safe {
@@ -2777,7 +2811,9 @@ h2 em {
   .section-intro h2,
   .section-heading-row h2 {
     font-size: 34px;
-    line-height: 1.08;
+    line-height: 1.1;
+    margin-top: 12px;
+    margin-bottom: 17px;
   }
 
   .section-intro p {
@@ -2800,6 +2836,7 @@ h2 em {
 
   .path-card h3 {
     margin-top: 50px;
+    margin-bottom: 13px;
   }
 
   /* NOTICE MOBILE */
@@ -2816,6 +2853,10 @@ h2 em {
 
   .notice-card .text-arrow {
     grid-column: 2;
+  }
+
+  .notice-card h3 {
+    margin-bottom: 10px;
   }
 
   /* STEPS MOBILE */
@@ -2875,6 +2916,7 @@ h2 em {
 
   .closing-cta h2 {
     font-size: 34px;
+    margin-bottom: 15px;
   }
 
   .closing-cta p {
@@ -2931,7 +2973,8 @@ h2 em {
   .directory-header h1,
   .privacy-hero h1 {
     font-size: 50px;
-    line-height: 1.03;
+    line-height: 1.05;
+    margin-bottom: 20px;
   }
 
   .directory-header p,
@@ -2990,6 +3033,7 @@ h2 em {
 
   .profile-heading h1 {
     font-size: 30px;
+    margin-bottom: 9px;
   }
 
   .profile-hero-actions {
@@ -3010,6 +3054,7 @@ h2 em {
 
   .content-card h2 {
     font-size: 25px;
+    margin-bottom: 16px;
   }
 
   .content-card p {
@@ -3040,6 +3085,10 @@ h2 em {
     padding: 22px;
   }
 
+  .next-appointment h2 {
+    margin-bottom: 15px;
+  }
+
   .appointment-person {
     margin: 19px 0;
   }
@@ -3059,6 +3108,7 @@ h2 em {
 
   .patient-welcome h1 {
     font-size: 35px;
+    margin-bottom: 9px;
   }
 
   /* PRIVACY MOBILE */
@@ -3075,6 +3125,10 @@ h2 em {
   .privacy-item:nth-child(even) {
     padding: 25px 0;
     border-left: 0;
+  }
+
+  .privacy-item h2 {
+    margin-bottom: 11px;
   }
 
   .privacy-alert {
@@ -3094,6 +3148,7 @@ h2 em {
 
   .modal h2 {
     font-size: 27px;
+    margin-bottom: 15px;
   }
 
   .choice-grid {
@@ -3135,6 +3190,7 @@ h2 em {
 
   .hero h1 {
     font-size: 43px;
+    line-height: 1.06;
   }
 
   .hero-actions {
